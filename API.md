@@ -3,6 +3,7 @@
 ## Serverlist
 
 * **GET /api/server/** 
+
 Description: Get all servers as a paginated list
 
 Response:
