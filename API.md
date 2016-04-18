@@ -1,0 +1,93 @@
+# API
+
+## Serverlist
+
+* **GET /api/server/** 
+Description: Get all servers as a paginated list
+
+Response:
+```json
+{
+   "total":38,
+   "per_page":15,
+   "current_page":1,
+   "last_page":3,
+   "next_page_url":"http://minecraft-datbase.com/api?page=2",
+   "prev_page_url":null,
+   "from":1,
+   "to":15,
+   "data":[
+      {
+         "id":1,
+         "address":"example.minecraft.com",
+         "motd":"§6■ ■ ■ §4§lE§a§lxample",
+         "version":"Spigot 1.9",
+         "online":0,
+         "onlinemode":1,
+         "players":0,
+         "maxplayers":1024,
+         "ping":null,
+         "created_at":"2016-04-12 14:18:44",
+         "updated_at":"2016-04-13 11:08:11",
+         "deleted_at":null
+      },
+[...]
+```
+
+* **GET /api/?page=pageNumber**
+
+Description: Lists the servers from a specific page
+
+Example: /api/?page=2
+
+Response: Similar to the one above
+
+
+
+* **GET /api/server/{address}**
+
+Description: Get specific server info
+
+Example: /api/server/example.minecraft.com
+
+Response:
+```json
+{  
+   "id":3,
+   "address":"example.minecraft.com",
+   "motd":"§6■ ■ ■ §4§lE§a§lxample",
+   "version":"BungeeCord 1.8",
+   "online":1,
+   "onlinemode":null,
+   "players":20052,
+   "maxplayers":20000,
+   "ping":9,
+   "created_at":"2016-04-12 14:19:07",
+   "updated_at":"2016-04-16 17:10:00",
+   "deleted_at":null
+}
+```
+
+### Banner generator
+
+Not implemented
+
+***
+
+## Players
+
+### UUID
+
+***
+
+## Skins
+
+***
+
+## Statistics
+
+***
+
+ToDo: 
+* Java Example
+* PHP Example
