@@ -44,7 +44,6 @@ Example: /api/?page=2
 Response: Similar to the one above
 
 
-
 * **GET /api/server/{address}**
 
 Description: Get specific server info
@@ -67,6 +66,7 @@ Response:
    "updated_at":"2016-04-16 17:10:00",
    "deleted_at":null
 }
+```
 
 * **GET /api/server/{address}/favicon**
 
@@ -75,7 +75,7 @@ Description: Get the favicon of the server
 Example: /api/server/example.minecraft.com/favicon
 
 Response: PNG image
-```
+
 
 ### Banner generator
 
