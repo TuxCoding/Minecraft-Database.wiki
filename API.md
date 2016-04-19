@@ -85,6 +85,10 @@ Not implemented
 
 ***
 
+## Plugins
+
+***
+
 ## Statistics
 
 ***
