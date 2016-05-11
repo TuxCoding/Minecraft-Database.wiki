@@ -33,11 +33,11 @@ Response:
 
 ***
 
-#### GET /api/?page=pageNumber
+#### GET /api/server?page=pageNumber
 
 Description: Lists the servers from a specific page
 
-Example: /api/?page=2
+Example: /api/server?page=2
 
 Response: Similar to the one above
 
