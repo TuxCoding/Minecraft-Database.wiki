@@ -35,11 +35,11 @@ Response:
 [...]
 ```
 
-* **GET /api/?page=pageNumber**
+* **GET /api/server?page=pageNumber**
 
 Description: Lists the servers from a specific page
 
-Example: /api/?page=2
+Example: /api/server?page=2
 
 Response: Similar to the one above
 
@@ -85,7 +85,45 @@ Not implemented
 
 ## Players
 
+* **GET /api/player/{name}**
+
+Description: Get specific player info
+
+Example: /api/player/notch
+
+Response:
+```json
+[
+   {
+      "id":1,
+      "uuid":"069a79f4-44e9-4726-a5be-fca90e38aaf5",
+      "name":"Notch",
+      "created_at":"2016-05-09 15:04:00",
+      "updated_at":"2016-05-09 15:04:00"
+   }
+]
+```
+
 ### UUID
+
+* **GET /api/player/{uuid}**
+
+Description: Get specific player info
+
+Example: /api/player/069a79f4-44e9-4726-a5be-fca90e38aaf5
+
+Response:
+```json
+[
+   {
+      "id":1,
+      "uuid":"069a79f4-44e9-4726-a5be-fca90e38aaf5",
+      "name":"Notch",
+      "created_at":"2016-05-09 15:04:00",
+      "updated_at":"2016-05-09 15:04:00"
+   }
+]
+```
 
 ***
 
@@ -95,9 +133,30 @@ Not implemented
 
 ## Plugins
 
+
 ***
 
 ## Statistics
+#### GET /api/stats
+
+Description: Get some basic stats about this project
+
+Response:
+```json
+{  
+   "totalServers":4906,
+   "onlineServers":4402,
+   "serverPlayers":"73298",
+   "totalServerPlayers":"2501466",
+   "onlineModeServer":2142,
+   "offlineModeServer":202,
+   "unkownModeServer":2058,
+   "avgPing":"221.6461",
+   "players":18107,
+   "skins":1
+}
+[...]
+```
 
 ***
 
